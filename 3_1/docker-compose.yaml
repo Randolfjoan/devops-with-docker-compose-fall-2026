@@ -1,6 +1,6 @@
 services:
   express-app:
-    image: DOCKER_HUB_USERNAME/express-app:latest
+    image: randolfjoan/express-app:latest
     ports:
       - "8080:8080"
     labels:
